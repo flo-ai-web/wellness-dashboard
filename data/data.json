@@ -1,30 +1,30 @@
 {
-  "generated": "2026-12-07T21:32",
+  "generated": "2026-12-08T17:12",
   "today": {
-    "date": "2026-12-07",
-    "weight": 113.3,
-    "rhr": 57,
-    "sleep": "8:48",
-    "sleep_score": 90.0,
-    "bodyFat": 37.3
+    "date": "2026-12-08",
+    "weight": 113.25,
+    "rhr": 59,
+    "sleep": "7:04",
+    "sleep_score": 86.0,
+    "bodyFat": 37.2
   },
   "yesterday": {
-    "date": "2026-12-06",
-    "steps": 6596,
-    "kcal": null,
-    "protein": null,
-    "carbs": null
+    "date": "2026-12-07",
+    "steps": 3305,
+    "kcal": 341,
+    "protein": 29.0,
+    "carbs": 9.0
   },
   "current_week": {
     "key": "2026-12-07/2026-12-13",
     "kw": "KW 50",
     "period": "7. Dec–13. Dec",
     "weight": 113.3,
-    "rhr": 57,
-    "sleep": "8:48",
-    "steps": null,
-    "kcal": null,
-    "protein": null,
+    "rhr": 58,
+    "sleep": "7:56",
+    "steps": 3305,
+    "kcal": 341,
+    "protein": 29,
     "train_min": null,
     "load": null
   },
@@ -684,11 +684,11 @@
       "kw": "KW 50",
       "period": "7. Dec–13. Dec",
       "weight": 113.3,
-      "rhr": 57,
-      "sleep": "8:48",
-      "steps": null,
-      "kcal": null,
-      "protein": null,
+      "rhr": 58,
+      "sleep": "7:56",
+      "steps": 3305,
+      "kcal": 341,
+      "protein": 29,
       "train_min": null,
       "load": null
     }
