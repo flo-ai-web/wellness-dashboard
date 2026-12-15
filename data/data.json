@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-14T23:31",
+  "generated": "2026-12-15T04:41",
   "today": {
-    "date": "2026-12-14",
-    "weight": 113.589,
-    "rhr": 62,
-    "sleep": "7:25",
-    "sleep_score": 85.0,
-    "bodyFat": 37.4
+    "date": "2026-12-15",
+    "weight": null,
+    "rhr": 63,
+    "sleep": null,
+    "sleep_score": null,
+    "bodyFat": null
   },
   "yesterday": {
-    "date": "2026-12-13",
-    "steps": 5490,
+    "date": "2026-12-14",
+    "steps": 11604,
     "kcal": null,
     "protein": null,
     "carbs": null
@@ -22,7 +22,7 @@
     "weight": 113.6,
     "rhr": 62,
     "sleep": "7:25",
-    "steps": null,
+    "steps": 11604,
     "kcal": null,
     "protein": null,
     "train_min": null,
@@ -699,7 +699,7 @@
       "weight": 113.6,
       "rhr": 62,
       "sleep": "7:25",
-      "steps": null,
+      "steps": 11604,
       "kcal": null,
       "protein": null,
       "train_min": null,
