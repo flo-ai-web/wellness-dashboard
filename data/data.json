@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-24T12:49",
+  "generated": "2026-12-24T15:30",
   "today": {
     "date": "2026-12-24",
     "weight": null,
-    "rhr": 53,
+    "rhr": 51,
     "sleep": "7:54",
     "sleep_score": 94.0,
     "bodyFat": null
@@ -20,7 +20,7 @@
     "kw": "KW 52",
     "period": "21. Dec–27. Dec",
     "weight": 110.5,
-    "rhr": 55,
+    "rhr": 54,
     "sleep": "7:14",
     "steps": 8579,
     "kcal": 3698,
@@ -710,7 +710,7 @@
       "kw": "KW 52",
       "period": "21. Dec–27. Dec",
       "weight": 110.5,
-      "rhr": 55,
+      "rhr": 54,
       "sleep": "7:14",
       "steps": 8579,
       "kcal": 3698,
